@@ -6,14 +6,14 @@ I'm a fourth-year Bachelor of Science in Information Technology student at North
 
 I'm interested in building practical web and mobile applications and continuously improving my development skills through hands-on projects.
 
-About Me
+## About Me
 
 - Fourth-year BSIT student at Northern Bukidnon State College
 - Interested in web and mobile application development
 - Developer of "FireScan", my capstone project
 - Continuously learning and improving my programming skills
 
-Technical Skills
+## Technical Skills
 
 - Languages: JavaScript, PHP, HTML, CSS
 - Web Development: React, Vite
@@ -21,7 +21,7 @@ Technical Skills
 - Backend / Database: Supabase
 - Tools: Visual Studio Code, Git, GitHub
 
-Featured Project
+## Featured Project
 
 FireScan – NBSC Fire Safety Equipment Monitoring and Inspection System
 
@@ -35,7 +35,7 @@ Live Website: https://firescan-nbsc.vercel.app/
 
 Repository: https://github.com/jaamee-s/nbsc-fire-safety-equipment-system
 
- Connect With Me
+## Connect With Me
 
 - GitHub: https://github.com/jaamee-s
 - LinkedIn: https://www.linkedin.com/in/james-florence-anticamara-692165457/
